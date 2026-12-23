@@ -55,11 +55,11 @@ try:
 except Exception:
     pass
 
-MY_NAME = os.getenv("MY_NAME", "").strip() or "My"
-OWNER = f"{MY_NAME}'s" if MY_NAME != "My" else "My"
+MY_NAME = os.getenv("MY_NAME", "").strip() or "Elakkiya"
+OWNER = f"{MY_NAME}'s" if MY_NAME != "Elakkiya" else "Elakkiya"
 MAX_RUNS = 3  # runs per visitor, so your free quota lasts
 
-TITLE = f"AI Career Prep Agent · {MY_NAME}" if MY_NAME != "My" else "AI Career Prep Agent"  # the browser tab
+TITLE = f"AI Career Prep Agent · {MY_NAME}" if MY_NAME != "Elakkiya" else "AI Career Prep Agent"  # the browser tab
 LOGO = HERE / "logo.png"  # the tab icon
 st.set_page_config(page_title=TITLE, page_icon=str(LOGO) if LOGO.exists() else "🚀", layout="wide")
 
