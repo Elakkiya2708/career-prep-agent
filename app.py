@@ -55,7 +55,7 @@ try:
 except Exception:
     pass
 
-MY_NAME = os.getenv("MY_NAME", "").strip() or "Elakkiya"
+MY_NAME = os.getenv("MY_NAME", "").strip() or "Elakkiya's"
 OWNER = f"{MY_NAME}'s" if MY_NAME != "Elakkiya" else "Elakkiya"
 MAX_RUNS = 3  # runs per visitor, so your free quota lasts
 
